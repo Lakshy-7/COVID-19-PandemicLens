@@ -1,5 +1,11 @@
 # PandemicLens
 
+## Live Demo
+
+**Try PandemicLens online:** [https://covid-19-pandemiclens.onrender.com](https://covid-19-pandemiclens.onrender.com)
+
+> The hosted demo may take a short time to wake up after inactivity on Render's free instance.
+
 **PandemicLens** is an interactive COVID-19 analytics dashboard built with FastAPI, Python and machine learning. It brings historical pandemic data together in one place so users can explore country-level trends, compare regions, inspect data quality, and evaluate short-term forecasting models.
 
 > **Dataset period:** 22 January – 5 October 2020. This project is an educational analysis of historical data, not a source of current COVID-19 or medical guidance.
