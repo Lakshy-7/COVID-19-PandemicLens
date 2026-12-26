@@ -153,4 +153,4 @@ Forecasting models are trained in memory at application startup; pre-trained mod
 
 ## License and acknowledgements
 
-The project source code is released under the [MIT License](LICENSE). Third-party datasets, charting libraries and map assets retain their own terms and attribution requirements; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+The project source code is released under the [MIT License](LICENSE). 
