@@ -12,10 +12,3 @@
 
 Map borders are for visualisation only and imply no position on any territory.
 
-## Reference study
-
-This project was written from scratch, using as reference material the
-"COVID-19 Pandemic Analysis" project (MIT License, Copyright (c) 2020 Sarvesh
-Kumar Sharma). Its choice of data sources, several cleaning decisions (removing
-cruise ships, harmonising country names) and the correlation figures shown in
-the app's replication table come from that work.
