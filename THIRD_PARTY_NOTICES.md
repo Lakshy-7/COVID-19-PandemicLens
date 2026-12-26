@@ -1,4 +1,4 @@
-# Third-party notices
+# DATA_AND_LIBRARY_CREDITS.md
 
 | Component | Used for | Terms |
 |---|---|---|
