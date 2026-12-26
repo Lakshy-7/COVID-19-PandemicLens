@@ -1,0 +1,4 @@
+* text=auto
+data/raw/** -text
+frontend/vendor/** -text
+*.png binary
